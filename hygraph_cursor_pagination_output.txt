@@ -1,0 +1,3 @@
+pages fetched: 3
+23 posts: p01 ... p23
+[{"id": "p01", "title": "Post 1"}, {"id": "p02", "title": "Post 2"}]

@@ -1,0 +1,4 @@
+reports read: 12 (3 commits x 4 runs)
+FLAKY  shop.test_search: passed and failed on the same commit in 3 of 3 commits
+BROKEN shop.test_cart_total: failed every run on c3 (a real bug, do not quarantine)
+quarantine list: shop.test_search
